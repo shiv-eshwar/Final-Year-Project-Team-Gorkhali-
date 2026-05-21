@@ -1,6 +1,5 @@
-# Financial Intelligence Platform - Team 46
+# Financial Intelligence Platform - Team Gorkhali
 
-Live Demo: [https://team46.in](https://team46.in)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
